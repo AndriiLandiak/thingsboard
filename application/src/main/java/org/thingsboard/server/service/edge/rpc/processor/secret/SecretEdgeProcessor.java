@@ -106,7 +106,7 @@ public class SecretEdgeProcessor extends BaseEdgeProcessor {
     // older edges drop customerId and would store a customer secret as a tenant one
     private boolean isSupportedByEdge(Secret secret, EdgeVersion edgeVersion) {
         return !EntityType.CUSTOMER.equals(secret.getOwnerId().getEntityType())
-                || !EdgeVersionUtils.isEdgeVersionOlderThan(edgeVersion, EdgeVersion.V_4_4_0_1);
+                || !EdgeVersionUtils.isEdgeVersionOlderThan(edgeVersion, EdgeVersion.V_4_4_1);
     }
 
     @Override
